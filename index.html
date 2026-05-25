@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Robert Jessan Payumo, IT Technical Support and Web Developer building practical internal business systems." />
+  <title>Robert Jessan Payumo | IT Support & Web Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            slate: {
+              50: '#fafafa', 100: '#f5f5f5', 200: '#e6e6e6', 300: '#d4d4d4',
+              400: '#a3a3a3', 500: '#737373', 600: '#525252', 700: '#404040',
+              800: '#262626', 900: '#141414', 950: '#0a0a0a'
+            },
+            primary: '#0a0a0a',
+            ink: '#0a0a0a'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="bg-slate-50 text-slate-950 transition-colors duration-300 font-sans dark:bg-slate-950 dark:text-white">
+
+  <div id="scrollProgress"></div>
+
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+      <a href="#home" class="brand-mark" aria-label="Robert Jessan Payumo home">
+        <span>RJ</span>
+        <strong>Payumo</strong>
+      </a>
+
+      <ul class="hidden items-center gap-7 text-sm font-semibold md:flex">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <a href="mailto:arjay.omuyap22@gmail.com" class="hidden md:inline-flex btn-compact">
+          <i class="fas fa-envelope"></i>
+          <span>Email me</span>
+        </a>
+        <button id="themeToggle" aria-label="Toggle dark mode" class="icon-button">
+          <i class="fas fa-moon dark:hidden"></i>
+          <i class="fas fa-sun hidden dark:block"></i>
+        </button>
+        <button id="menuToggle" aria-label="Open menu" class="icon-button md:hidden">
+          <i class="fas fa-bars" id="menuIcon"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white px-5 py-4 shadow-sm dark:border-slate-800 dark:bg-slate-950 md:hidden">
+      <ul class="grid gap-2 text-sm font-semibold">
+        <li><a href="#home" class="mobile-nav-link" onclick="closeMobileMenu()">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" onclick="closeMobileMenu()">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link" onclick="closeMobileMenu()">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" onclick="closeMobileMenu()">Projects</a></li>
+        <li><a href="#experience" class="mobile-nav-link" onclick="closeMobileMenu()">Experience</a></li>
+        <li><a href="#contact" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero-section">
+      <span class="hero-ghost" aria-hidden="true">DEV</span>
+      <div class="hero-grid mx-auto grid max-w-7xl items-center gap-12 px-5">
+        <div class="reveal-left">
+          <div class="availability-pill">
+            <span></span>
+            Available for IT support and web development roles
+          </div>
+          <p class="eyebrow">IT Technical Support / Web Developer</p>
+          <h1 class="hero-title">
+            <span>Hi, I'm</span>
+            <span class="gradient-word">Robert Jessan Payumo</span>
+          </h1>
+          <div class="role-line">
+            <span id="typedRole"></span><span class="typed-cursor">|</span>
+          </div>
+          <p class="hero-copy">
+            I'm Robert Jessan Payumo, an IT Technical Support professional with 3 years of hands-on experience, now building Django and PostgreSQL systems that improve daily operations.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">
+              <i class="fas fa-layer-group"></i>
+              View Work
+            </a>
+            <a href="#contact" class="btn-outline">
+              <i class="fas fa-paper-plane"></i>
+              Let's Talk
+            </a>
+          </div>
+
+          <div class="metric-row">
+            <div>
+              <strong data-target="3" data-suffix="+">0</strong>
+              <span>Years IT Support</span>
+            </div>
+            <div>
+              <strong data-target="4" data-suffix="">0</strong>
+              <span>Featured Systems</span>
+            </div>
+            <div>
+              <strong data-target="10" data-suffix="+">0</strong>
+              <span>Core Tools</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-right">
+          <div class="av-wrap">
+
+            <!-- Pulsing glow rings -->
+            <div class="av-ring av-ring-1"></div>
+            <div class="av-ring av-ring-2"></div>
+            <div class="av-ring av-ring-3"></div>
+
+            <!-- Circular photo -->
+            <div class="av-circle">
+              <img src="profile2.png" alt="Robert Jessan Payumo"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="av-initials" style="display:none;">RP</div>
+            </div>
+
+            <!-- Floating skill icons -->
+            <div class="av-icon av-tl" title="HTML5"><i class="fab fa-html5"></i></div>
+            <div class="av-icon av-tr" title="Django / Python"><i class="fab fa-python"></i></div>
+            <div class="av-icon av-bl" title="JavaScript"><i class="fab fa-js-square"></i></div>
+            <div class="av-icon av-br" title="PostgreSQL"><i class="fas fa-database"></i></div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <span class="scroll-cue-mouse"><span></span></span>
+        <span class="scroll-cue-text">Scroll</span>
+      </a>
+    </section>
+
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>End-user Support</span><i class="marquee-dot"></i>
+        <span>Network Troubleshooting</span><i class="marquee-dot"></i>
+        <span>Database Backup</span><i class="marquee-dot"></i>
+        <span>Internal Web Systems</span><i class="marquee-dot"></i>
+        <span>Django</span><i class="marquee-dot"></i>
+        <span>PostgreSQL</span><i class="marquee-dot"></i>
+        <span>IT Support</span><i class="marquee-dot"></i>
+        <span>End-user Support</span><i class="marquee-dot"></i>
+        <span>Network Troubleshooting</span><i class="marquee-dot"></i>
+        <span>Database Backup</span><i class="marquee-dot"></i>
+        <span>Internal Web Systems</span><i class="marquee-dot"></i>
+        <span>Django</span><i class="marquee-dot"></i>
+        <span>PostgreSQL</span><i class="marquee-dot"></i>
+        <span>IT Support</span><i class="marquee-dot"></i>
+      </div>
+    </section>
+
+    <section id="about" class="section-block bg-white dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="section-header reveal">
+          <span class="section-tag">About</span>
+          <h2 class="section-title">Support experience with a developer mindset.</h2>
+          <p class="section-copy">
+            My work sits between daily IT operations and practical software delivery.
+          </p>
+        </div>
+
+        <div class="mt-14 grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr]">
+          <div class="about-photo-shell reveal-left">
+            <img src="profile2.png" alt="Robert Jessan Payumo" class="about-photo" />
+            <div class="about-note">
+              <strong>3+ years</strong>
+              <span>hands-on IT operations</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal-right">
+            <h3>From troubleshooting desks to building business tools.</h3>
+            <p>
+              I started in IT Technical Support, handling computer and printer maintenance, network support, system troubleshooting, and database backup routines. That experience trained me to diagnose issues carefully, communicate clearly, and keep operations moving.
+            </p>
+            <p>
+              I later grew into web development by building internal systems with Python, Django, PostgreSQL, HTML, CSS, JavaScript, and Tailwind CSS. My advantage is practical context: I build tools based on how teams actually work.
+            </p>
+
+            <div class="info-grid">
+              <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Location</span>
+                <strong>Philippines</strong>
+              </div>
+              <div class="info-card">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Education</span>
+                <strong>BS Information Technology</strong>
+              </div>
+              <div class="info-card">
+                <i class="fas fa-envelope"></i>
+                <span>Email</span>
+                <strong class="break-all">arjay.omuyap22@gmail.com</strong>
+              </div>
+              <div class="info-card">
+                <i class="fas fa-briefcase"></i>
+                <span>Status</span>
+                <strong>Open to opportunities</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-block">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">A practical stack for support-driven development.</h2>
+          <p class="section-copy">
+            Core tools I use across troubleshooting, automation, and web system builds.
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+          <article class="skill-card reveal">
+            <div class="skill-heading">
+              <i class="fas fa-laptop-code"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="skill-bar" data-skill="HTML5" data-pct="95"></div>
+              <div class="skill-bar" data-skill="CSS3" data-pct="88"></div>
+              <div class="skill-bar" data-skill="JavaScript" data-pct="80"></div>
+              <div class="skill-bar" data-skill="Tailwind CSS" data-pct="90"></div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-heading">
+              <i class="fas fa-server"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="skill-bar" data-skill="Python" data-pct="82"></div>
+              <div class="skill-bar" data-skill="Django" data-pct="78"></div>
+              <div class="skill-bar" data-skill="REST APIs" data-pct="75"></div>
+              <div class="skill-bar" data-skill="PostgreSQL" data-pct="80"></div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-heading">
+              <i class="fas fa-screwdriver-wrench"></i>
+              <h3>IT Operations</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="skill-bar" data-skill="IT Support" data-pct="92"></div>
+              <div class="skill-bar" data-skill="Troubleshooting" data-pct="90"></div>
+              <div class="skill-bar" data-skill="Hardware / OS" data-pct="88"></div>
+              <div class="skill-bar" data-skill="Network Setup" data-pct="85"></div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-heading">
+              <i class="fas fa-database"></i>
+              <h3>Database</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="skill-bar" data-skill="SQL Queries" data-pct="85"></div>
+              <div class="skill-bar" data-skill="PostgreSQL" data-pct="82"></div>
+              <div class="skill-bar" data-skill="MySQL" data-pct="75"></div>
+              <div class="skill-bar" data-skill="DB Design" data-pct="78"></div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-heading">
+              <i class="fas fa-code-branch"></i>
+              <h3>Tools</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="skill-bar" data-skill="Git" data-pct="85"></div>
+              <div class="skill-bar" data-skill="GitHub" data-pct="83"></div>
+              <div class="skill-bar" data-skill="VS Code" data-pct="95"></div>
+              <div class="skill-bar" data-skill="Windows OS" data-pct="92"></div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-heading">
+              <i class="fas fa-wand-magic-sparkles"></i>
+              <h3>AI-Assisted Work</h3>
+            </div>
+            <div class="space-y-3">
+              <div class="skill-bar" data-skill="ChatGPT" data-pct="90"></div>
+              <div class="skill-bar" data-skill="Claude Code" data-pct="88"></div>
+              <div class="skill-bar" data-skill="GitHub Copilot" data-pct="82"></div>
+              <div class="skill-bar" data-skill="Gemini / Codex" data-pct="78"></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tech-cloud reveal">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Tailwind CSS</span>
+          <span>Python</span>
+          <span>Django</span>
+          <span>PostgreSQL</span>
+          <span>MySQL</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>Windows</span>
+          <span>Networking</span>
+          <span>ChatGPT</span>
+          <span>Claude Code</span>
+          <span>Copilot</span>
+          <span>Codex</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-block bg-white dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured internal systems and support tools.</h2>
+          <p class="section-copy">
+            Projects shaped by real business workflows, not just tutorial builds.
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-2">
+          <article class="project-card reveal">
+            <span class="project-no" aria-hidden="true">01</span>
+            <span class="project-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+            <div class="project-top">
+              <div class="project-icon"><i class="fas fa-ship"></i></div>
+              <span class="project-status">Completed</span>
+            </div>
+            <h3>Shipyard Management System</h3>
+            <p>
+              A web-based system for organizing vessel records, work order tracking, employee information, and operational status updates.
+            </p>
+            <div class="project-impact">
+              <strong>Impact</strong>
+              <span>Centralized shipyard data and reduced manual tracking across daily operations.</span>
+            </div>
+            <div class="tag-row">
+              <span>Django</span>
+              <span>PostgreSQL</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-no" aria-hidden="true">02</span>
+            <span class="project-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+            <div class="project-top">
+              <div class="project-icon"><i class="fas fa-clock"></i></div>
+              <span class="project-status">Completed</span>
+            </div>
+            <h3>Manhour Monitoring System</h3>
+            <p>
+              Tracks employee manhours per project or task, with reporting support for costing, payroll review, and productivity checks.
+            </p>
+            <div class="project-impact">
+              <strong>Impact</strong>
+              <span>Improved visibility into labor allocation and made recurring reports easier to prepare.</span>
+            </div>
+            <div class="tag-row">
+              <span>Django</span>
+              <span>PostgreSQL</span>
+              <span>Python</span>
+              <span>Tailwind CSS</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-no" aria-hidden="true">03</span>
+            <span class="project-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+            <div class="project-top">
+              <div class="project-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+              <span class="project-status">Completed</span>
+            </div>
+            <h3>Quotation System</h3>
+            <p>
+              A digital quotation workflow for preparing client quotations, tracking approval status, and keeping pricing data easier to manage.
+            </p>
+            <div class="project-impact">
+              <strong>Impact</strong>
+              <span>Reduced repetitive quotation preparation and created a clearer status trail.</span>
+            </div>
+            <div class="tag-row">
+              <span>Django</span>
+              <span>PostgreSQL</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-no" aria-hidden="true">04</span>
+            <span class="project-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+            <div class="project-top">
+              <div class="project-icon"><i class="fas fa-toolbox"></i></div>
+              <span class="project-status ongoing">Ongoing</span>
+            </div>
+            <h3>IT Support Toolkit</h3>
+            <p>
+              A growing set of support scripts and workflow helpers for diagnostics, maintenance checks, printer concerns, and backup routines.
+            </p>
+            <div class="project-impact">
+              <strong>Impact</strong>
+              <span>Turns repeated support tasks into faster, more consistent processes.</span>
+            </div>
+            <div class="tag-row">
+              <span>Python</span>
+              <span>Windows</span>
+              <span>Automation</span>
+              <span>IT Support</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section-block">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">A timeline of support, systems, and growth.</h2>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-card reveal-left">
+            <div class="experience-date">2023 - Present</div>
+            <div>
+              <h3>IT Technical Support / Web Developer</h3>
+              <p class="company">Current Position</p>
+              <p>
+                Builds and maintains internal web-based systems while continuing to support day-to-day IT needs across users, devices, networks, and business applications.
+              </p>
+              <div class="tag-row">
+                <span>Django</span>
+                <span>PostgreSQL</span>
+                <span>System Support</span>
+                <span>DB Backup</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card reveal-right">
+            <div class="experience-date">2022 - Present</div>
+            <div>
+              <h3>IT Technical Support</h3>
+              <p class="company">Hands-on IT Operations</p>
+              <p>
+                Handles troubleshooting, computer and printer maintenance, network support, hardware and OS concerns, user assistance, and routine operational support.
+              </p>
+              <div class="tag-row">
+                <span>Troubleshooting</span>
+                <span>Computer Maintenance</span>
+                <span>Printer Support</span>
+                <span>Networking</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card reveal-left">
+            <div class="experience-date">2023 - Present</div>
+            <div>
+              <h3>Self-Developed Web Developer</h3>
+              <p class="company">Internal Projects and Continuous Learning</p>
+              <p>
+                Learned web development independently and applied it to workplace problems using Python, Django, PostgreSQL, Tailwind CSS, and AI-assisted development tools.
+              </p>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>Django</span>
+                <span>Tailwind CSS</span>
+                <span>AI Tools</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block bg-white dark:bg-slate-900">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="contact-panel reveal">
+          <div>
+            <span class="section-tag">Contact</span>
+            <h2>Let's build something useful.</h2>
+            <p>
+              Open to web development work, IT support roles, freelance projects, and collaborations.
+            </p>
+
+            <div class="contact-list">
+              <a href="mailto:arjay.omuyap22@gmail.com">
+                <i class="fas fa-envelope"></i>
+                <span>arjay.omuyap22@gmail.com</span>
+              </a>
+              <a href="tel:+639XXXXXXXXX">
+                <i class="fas fa-phone"></i>
+                <span>+63 950 865 3641</span>
+              </a>
+              <div>
+                <i class="fas fa-location-dot"></i>
+                <span>Philippines</span>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-grid">
+              <label>
+                <span>First Name</span>
+                <input type="text" id="fname" name="fname" placeholder="Juan" required />
+              </label>
+              <label>
+                <span>Last Name</span>
+                <input type="text" id="lname" name="lname" placeholder="Dela Cruz" required />
+              </label>
+            </div>
+            <label>
+              <span>Email Address</span>
+              <input type="email" id="email" name="email" placeholder="juan@example.com" required />
+            </label>
+            <label>
+              <span>Subject</span>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </label>
+            <button type="submit" class="btn-primary w-full justify-center" id="submitBtn">
+              <i class="fas fa-paper-plane"></i>
+              Send Message
+            </button>
+            <div id="formSuccess" class="form-success hidden">
+              <i class="fas fa-check-circle"></i>
+              Message sent. I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-5 md:flex-row">
+      <div>
+        <a href="#home" class="brand-mark footer-brand">
+          <span>RJ</span>
+          <strong>Payumo</strong>
+        </a>
+        <p>IT Technical Support & Web Developer</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Robert Jessan Payumo. Built with HTML, Tailwind CSS, and JavaScript.
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top" class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
